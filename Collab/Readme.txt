@@ -1,0 +1,1 @@
+we collab here whatever algo and new trading bots you have make respective folders and put your versions in them
